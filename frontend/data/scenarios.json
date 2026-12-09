@@ -1,0 +1,124 @@
+{
+  "scenarios": [
+    {
+      "id": "edu_mobile_niger",
+      "label": "Application mobile éducative (Niger)",
+      "description": "App mobile hors-ligne pour élèves en zone rurale, petite équipe, budget serré.",
+      "data": {
+        "project_name": "EduMobile Niger",
+        "project_type": "mobile",
+        "domain": "education",
+        "team_size": "small",
+        "experience_level": "intermediate",
+        "budget": "low",
+        "deadline": "short",
+        "security_level": "low",
+        "data_sensitivity": "low",
+        "offline_support": "yes",
+        "realtime_need": "no",
+        "ai_integration": "no",
+        "expected_load": "low",
+        "scalability_need": "low",
+        "criticality": "low",
+        "testing_priority": "medium",
+        "maintenance_level": "low"
+      }
+    },
+    {
+      "id": "fintech_saas",
+      "label": "Plateforme FinTech SaaS",
+      "description": "SaaS financier haute sécurité, grande équipe, forte scalabilité et criticité élevée.",
+      "data": {
+        "project_name": "FinTech SaaS Platform",
+        "project_type": "saas",
+        "domain": "finance",
+        "team_size": "large",
+        "experience_level": "experienced",
+        "budget": "high",
+        "deadline": "long",
+        "security_level": "high",
+        "data_sensitivity": "high",
+        "offline_support": "no",
+        "realtime_need": "yes",
+        "ai_integration": "yes",
+        "expected_load": "high",
+        "scalability_need": "high",
+        "criticality": "high",
+        "testing_priority": "high",
+        "maintenance_level": "high"
+      }
+    },
+    {
+      "id": "ecommerce_web",
+      "label": "Site e-commerce web",
+      "description": "Boutique en ligne classique, équipe moyenne, budget moyen, délai raisonnable.",
+      "data": {
+        "project_name": "BoutiqueOnline",
+        "project_type": "web",
+        "domain": "ecommerce",
+        "team_size": "medium",
+        "experience_level": "intermediate",
+        "budget": "medium",
+        "deadline": "medium",
+        "security_level": "medium",
+        "data_sensitivity": "medium",
+        "offline_support": "no",
+        "realtime_need": "no",
+        "ai_integration": "no",
+        "expected_load": "medium",
+        "scalability_need": "medium",
+        "criticality": "medium",
+        "testing_priority": "medium",
+        "maintenance_level": "medium"
+      }
+    },
+    {
+      "id": "health_api",
+      "label": "API de gestion médicale",
+      "description": "API REST pour dossiers patients, données très sensibles, criticité élevée.",
+      "data": {
+        "project_name": "MedAPI",
+        "project_type": "api",
+        "domain": "health",
+        "team_size": "medium",
+        "experience_level": "experienced",
+        "budget": "medium",
+        "deadline": "medium",
+        "security_level": "high",
+        "data_sensitivity": "high",
+        "offline_support": "no",
+        "realtime_need": "no",
+        "ai_integration": "no",
+        "expected_load": "medium",
+        "scalability_need": "medium",
+        "criticality": "high",
+        "testing_priority": "high",
+        "maintenance_level": "high"
+      }
+    },
+    {
+      "id": "admin_desktop",
+      "label": "Application de bureau administrative",
+      "description": "Outil de gestion interne, équipe réduite, usage hors-ligne.",
+      "data": {
+        "project_name": "AdminDesk",
+        "project_type": "desktop",
+        "domain": "administration",
+        "team_size": "small",
+        "experience_level": "intermediate",
+        "budget": "low",
+        "deadline": "medium",
+        "security_level": "medium",
+        "data_sensitivity": "medium",
+        "offline_support": "yes",
+        "realtime_need": "no",
+        "ai_integration": "no",
+        "expected_load": "low",
+        "scalability_need": "low",
+        "criticality": "medium",
+        "testing_priority": "medium",
+        "maintenance_level": "low"
+      }
+    }
+  ]
+}
