@@ -24,7 +24,11 @@ import scenarios as sc
 # ---------------------------------------------------------------------------
 
 app = Flask(__name__)
-CORS(app)  # Autorise les requêtes cross-origin (frontend sur port différent)
+CORS(app, origins=[
+    "https://archiguidex-frontend.vercel.app",  # ton site en ligne
+    "http://localhost:8080",                    # ton test en local
+    "http://127.0.0.1:8080",                    # idem, autre écriture
+]) # Autorise les requêtes cross-origin (frontend sur port différent)
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
