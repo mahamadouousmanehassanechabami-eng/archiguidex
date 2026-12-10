@@ -3,7 +3,7 @@
 ## Ce qu'est ArchiGuide
 
 ArchiGuide est un système expert d'aide à la décision en génie logiciel.
-Il prend en entrée le profil d'un projet (17 paramètres) et produit un rapport
+Il prend en entrée le profil d'un projet (16 paramètres) et produit un rapport
 structuré avec des recommandations justifiées et une analyse des risques.
 
 ---
