@@ -112,7 +112,17 @@ python test_engine.py
 
 ---
 
+## Démo en ligne
+
+- Application : https://archiguidex-frontend.vercel.app
+- API (backend) : https://archiguidex.onrender.com/api/health
+
+Le backend est hébergé sur l'offre gratuite de Render : la première requête
+peut prendre jusqu'à une minute si le service dormait.
+
 ## Auteur
+
+Mahamadou Ousmane Hassane 
 
 Projet académique — Génie Logiciel 
 EMIG · École des Mines, de l'Industrie et de la Géologie · Niamey, Niger
