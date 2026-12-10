@@ -13,11 +13,11 @@
 // CONFIGURATION
 // ---------------------------------------------------------------------------
 
-const API_BASE = location.hostname === "localhost"
+const isLocal = ["localhost", "127.0.0.1"].includes(location.hostname);
+
+const API_BASE = isLocal
   ? "http://localhost:5000/api"
   : "https://archiguidex.onrender.com/api";
-
-// ---------------------------------------------------------------------------
 // UTILITAIRES
 // ---------------------------------------------------------------------------
 
